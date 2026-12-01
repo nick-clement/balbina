@@ -1,0 +1,53 @@
+---
+import { site } from '../data/site';
+// Live booking calendar: Cal.com inline embed. Used once site.calLink is set (for example 'balbina-garza/15min').
+const link = site.calLink;
+---
+
+<div class="booking" id="book">
+  <h2>Book a free 15-minute call</h2>
+  <p class="booking-lede">
+    Tell me what is worrying you and ask whatever you need to. There is no obligation, and you can
+    choose a video call or a phone call.
+  </p>
+
+  <div class="cal-embed" id="cal-embed" data-cal-link={link}></div>
+  <noscript>
+    <p class="booking-alt"><a href={`https://cal.com/${link}`}>Open the booking calendar</a></p>
+  </noscript>
+
+  <p class="booking-alt">
+    Prefer to talk first? Call <a href={`tel:${site.phoneIntl}`}>{site.phone}</a> or <a href={`mailto:${site.email}?subject=Web%20Enquiry`}>email me</a>.
+  </p>
+</div>
+
+<script is:inline>
+  (function (C, A, L) {
+    var p = function (a, ar) { a.q.push(ar); };
+    var d = C.document;
+    C.Cal = C.Cal || function () {
+      var cal = C.Cal, ar = arguments;
+      if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement('script')).src = A; cal.loaded = true; }
+      if (ar[0] === L) {
+        var api = function () { p(api, arguments); };
+        var namespace = ar[1];
+        api.q = api.q || [];
+        if (typeof namespace === 'string') { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ['initNamespace', namespace]); }
+        else p(cal, ar);
+        return;
+      }
+      p(cal, ar);
+    };
+  })(window, 'https://app.cal.com/embed/embed.js', 'init');
+  var el = document.getElementById('cal-embed');
+  var link = el && el.getAttribute('data-cal-link');
+  if (link) {
+    Cal('init', 'call', { origin: 'https://app.cal.com' });
+    Cal.ns.call('inline', { elementOrSelector: '#cal-embed', calLink: link, config: { layout: 'month_view' } });
+    Cal.ns.call('ui', {
+      hideEventTypeDetails: true,
+      layout: 'month_view',
+      cssVarsPerTheme: { light: { 'cal-brand': '#17302a' }, dark: { 'cal-brand': '#17302a' } },
+    });
+  }
+</script>

@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import BookingPreview from '../components/BookingPreview.astro';
+import CalEmbed from '../components/CalEmbed.astro';
 import { site } from '../data/site';
 import { breadcrumbSchema } from '../lib/schema';
 ---
@@ -46,7 +47,7 @@ import { breadcrumbSchema } from '../lib/schema';
         </p>
       </div>
 
-      <BookingPreview />
+      {site.calLink ? <CalEmbed /> : <BookingPreview />}
     </div>
   </section>
 

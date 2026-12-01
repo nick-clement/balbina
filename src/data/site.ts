@@ -42,6 +42,8 @@ export const site = {
   // Add fees here when she has agreed them, e.g.
   // fees: [{ label: 'Initial consultation (90 minutes)', price: '£000' }]
   fees: null as null | { label: string; price: string }[],
+  // Cal.com booking link for the free call, e.g. 'balbina-garza/15min'. Leave empty to show the preview calendar.
+  calLink: '',
   // Fees are not published. This line replaces a price list.
   feesNote: 'I am happy to talk about fees over the phone, and I have space for a couple of reduced fee places.',
 };
