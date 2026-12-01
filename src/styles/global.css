@@ -131,12 +131,12 @@ a:hover { background-size: 0% 0.07em; background-position: 100% 100%; }
 .section-ink .muted { color: var(--on-ink-soft); }
 
 /* Home hero: honey field, one scribble that draws itself once */
-.hero { background: var(--honey); position: relative; overflow: hidden; padding-block: clamp(3rem, 7vw, 6rem) clamp(3.5rem, 7vw, 6rem); }
+.hero { background: var(--honey); position: relative; overflow: hidden; padding-block: clamp(2rem, 4.5vw, 4rem) clamp(3rem, 6vw, 5rem); }
 .hero .container { position: relative; z-index: 1; }
-.hero h1 { font-size: clamp(2.9rem, 7.4vw, 6.4rem); line-height: 0.96; letter-spacing: -0.035em; max-width: 8.2em; margin-bottom: 0.45em; }
-.hero .lede { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.5; max-width: 28em; margin-bottom: 2.1rem; }
+.hero h1 { font-size: clamp(2.9rem, 6.2vw, 5.2rem); line-height: 0.96; letter-spacing: -0.035em; max-width: 9.4em; margin-bottom: 0.4em; }
+.hero .lede { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.5; max-width: 28em; margin-bottom: 1.7rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 1.2rem 1.6rem; align-items: center; }
-.hero-where { margin: 2.4rem 0 0; font-size: 1rem; }
+.hero-where { margin: 1.8rem 0 0; font-size: 1.05rem; line-height: 1.55; }
 .hero .hero-art { position: absolute; z-index: 0; right: 4%; top: 22%; width: min(40vw, 600px); pointer-events: none; }
 @media (max-width: 52rem) {
   .hero { padding-bottom: 2.5rem; }
