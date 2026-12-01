@@ -1,6 +1,6 @@
 ---
 title: "What children need when parents separate"
-description: "How to help children cope with separation and divorce."
+description: "How to help children cope with separation and divorce, what they need to hear, and how parents can support them."
 date: 2026-10-26
 art: house
 draft: false

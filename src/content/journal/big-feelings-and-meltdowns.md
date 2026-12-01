@@ -1,5 +1,6 @@
 ---
 title: "Big feelings and meltdowns: what is going on?"
+seoTitle: "Big Feelings and Meltdowns in Children"
 description: "Why young children melt down, and what helps in the moment and afterwards."
 date: 2026-10-08
 art: balloons

@@ -1,6 +1,6 @@
 ---
 title: "Anger in children: what lies underneath"
-description: "Why children get angry, and how to respond in a way that helps."
+description: "Why children get angry, what often lies underneath it, and how parents can respond in a way that helps."
 date: 2026-10-29
 art: sun
 draft: false

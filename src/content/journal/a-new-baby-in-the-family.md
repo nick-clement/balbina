@@ -1,5 +1,6 @@
 ---
 title: "A new baby in the family: helping an older child"
+seoTitle: "A New Baby: Helping an Older Child Cope"
 description: "How to support an older child through the arrival of a new brother or sister."
 date: 2026-10-22
 art: mobile
