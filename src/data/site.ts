@@ -23,7 +23,7 @@ export const site = {
   },
   geo: { lat: 51.3844909, lng: -2.3632195 },
   // Opens Google Maps on the address. Swap for her Google Business Profile link when she shares it.
-  mapUrl: 'https://www.google.com/maps/search/?api=1&query=33+Gay+Street%2C+Bath+BA1+2NT',
+  mapUrl: 'https://share.google/Vw2WajUceWWJuHS5T',
 
   ico: '00012182897',
   years: 27,
