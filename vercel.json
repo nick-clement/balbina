@@ -23,27 +23,5 @@
         }
       ]
     }
-  ],
-  "redirects": [
-    {
-      "source": "/blog",
-      "destination": "/journal",
-      "permanent": true
-    },
-    {
-      "source": "/post/:slug*",
-      "destination": "/journal",
-      "permanent": true
-    },
-    {
-      "source": "/book-online",
-      "destination": "/contact",
-      "permanent": true
-    },
-    {
-      "source": "/service-page/:slug*",
-      "destination": "/services",
-      "permanent": true
-    }
   ]
 }
