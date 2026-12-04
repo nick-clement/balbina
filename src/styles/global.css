@@ -206,7 +206,7 @@ a:hover { background-size: 0% 1.5px; background-position: 100% 100%; }
 .step-num { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(3.6rem, 6vw, 5rem); line-height: 1; letter-spacing: -0.04em; color: var(--honey); margin-bottom: 0.7rem; }
 .steps h3 { color: var(--paper); }
 .steps p { color: var(--on-ink-soft); margin: 0; }
-.section-ink a { --ul: var(--honey); }
+.section-ink a { --ul: color-mix(in srgb, var(--honey) 55%, transparent); }
 
 .timeline { list-style: none; padding: 0; margin: 0; }
 .timeline li { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; padding-block: 0.95rem; border-top: 1px solid rgba(23, 48, 42, 0.28); }
@@ -266,7 +266,7 @@ a:hover { background-size: 0% 1.5px; background-position: 100% 100%; }
 
 /* Footer */
 .site-footer { background: var(--ink); color: var(--paper); padding-top: clamp(3rem, 6vw, 4.5rem); font-size: 1rem; }
-.site-footer a { --ul: var(--honey); }
+.site-footer a { --ul: color-mix(in srgb, var(--honey) 55%, transparent); }
 .site-footer .muted { color: var(--on-ink-soft); }
 .footer-grid { display: grid; gap: 2.25rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
 .footer-grid p { margin-bottom: 0.55em; }
