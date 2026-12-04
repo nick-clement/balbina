@@ -103,7 +103,7 @@ a:hover { background-size: 0% 1.5px; background-position: 100% 100%; }
 /* Nav links: the line draws in from the left on hover, and stays on the current page */
 .nav-desktop a:not(.btn), .nav-mobile a:not(.btn) {
   font-family: var(--display); font-weight: 500; font-size: 0.98rem;
-  background-size: 0% 2px; background-position: 0 100%;
+  background-size: 0% 2px; background-position: 0 100%; white-space: nowrap;
 }
 .nav-desktop a:not(.btn):hover, .nav-mobile a:not(.btn):hover,
 .nav-desktop a[aria-current='page'], .nav-mobile a[aria-current='page'] { background-size: 100% 2px; background-position: 0 100%; }
@@ -119,7 +119,7 @@ a:hover { background-size: 0% 1.5px; background-position: 100% 100%; }
 }
 .nav-mobile ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; }
 .nav-mobile .btn-menu { text-align: center; white-space: nowrap; padding: 0.85rem 1.4rem; }
-@media (max-width: 52rem) {
+@media (max-width: 62rem) {
   .nav-desktop { display: none; }
   .nav-mobile { display: block; }
 }
