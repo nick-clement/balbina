@@ -51,15 +51,15 @@ h3 { font-size: 1.35rem; letter-spacing: -0.015em; line-height: 1.15; }
 
 p { margin: 0 0 1.15em; }
 a {
-  --ul: currentColor;
+  --ul: color-mix(in srgb, currentColor 55%, transparent);
   color: inherit; text-decoration: none;
   background-image: linear-gradient(var(--ul), var(--ul));
   padding-bottom: var(--ul-gap, 5px); line-height: normal;
-  background-repeat: no-repeat; background-size: 100% 0.07em; background-position: 0 100%;
+  background-repeat: no-repeat; background-size: 100% 1.5px; background-position: 0 100%;
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
   transition: background-size 0.35s ease, background-position 0.35s ease, background-color 0.2s ease;
 }
-a:hover { background-size: 0% 0.07em; background-position: 100% 100%; }
+a:hover { background-size: 0% 1.5px; background-position: 100% 100%; }
 .btn, .brand, .skip, .index a, .post-card { background-image: none; line-height: inherit; }
 .brand, .post-card { padding-bottom: 0; }
 @media (prefers-reduced-motion: reduce) { a { transition: none; } }
