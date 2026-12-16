@@ -33,19 +33,8 @@ Therapy offers a private, steady space where a young person can begin to speak, 
 
 ## If you have just found out
 
-Try to stay calm and listen. Thank your child for telling you, or tell them you are glad to be talking about it. Ask open questions, avoid anger or ultimatums, and let them know you are not going anywhere. Make an appointment with your GP, who can check any injuries and help with next steps. If you would like to talk it through first, you are welcome to book a free 15-minute call.
+Your GP is a good first step, and you are welcome to book a free 15-minute call to talk it through.
 
 ## Getting urgent help
 
-If a child is in immediate danger, or has hurt themselves badly, call 999 or go to A&E.
-
-If you are worried about their mental health and need advice today, call NHS 111 and choose the mental health option (option 2). It is open day and night, and for children as well as adults.
-
-Other free support, any time of day:
-
-- Papyrus HOPELINE247 for young people, and for anyone worried about one: call 0800 068 4141 or text 88247.
-- Childline for children and young people: call 0800 1111.
-- Shout, a free text line: text 85258.
-- Samaritans, for anyone: call 116 123.
-
-I am not an emergency service, and I do not monitor messages outside working hours.
+If a child is in immediate danger, or has hurt themselves badly, call 999 or go to A&E. If you need advice today, call NHS 111 and choose the mental health option. I am not an emergency service, and I do not monitor messages outside working hours.
