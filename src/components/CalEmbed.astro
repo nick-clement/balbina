@@ -11,14 +11,27 @@ const link = site.calLink;
     choose a video call or a phone call.
   </p>
 
-  <div class="cal-embed" id="cal-embed" data-cal-link={link}></div>
-  <noscript>
-    <p class="booking-alt"><a href={`https://cal.com/${link}`}>Open the booking calendar</a></p>
-  </noscript>
+  {link ? (
+    <>
+      <div class="cal-embed" id="cal-embed" data-cal-link={link}></div>
+      <noscript>
+        <p class="booking-alt"><a href={`https://cal.com/${link}`}>Open the booking calendar</a></p>
+      </noscript>
+    </>
+  ) : (
+    <div class="cal-pending">
+      <p class="cal-pending-head">Online booking is coming soon</p>
+      <p>In the meantime, call or email and I will find a time for your free call.</p>
+      <p class="cal-pending-actions">
+        <a class="btn" href={`tel:${site.phoneIntl}`}>Call {site.phone}</a>
+        <a class="btn btn-ghost" href={`mailto:${site.email}?subject=Free%2015-minute%20call`}>Email me</a>
+      </p>
+    </div>
+  )}
 
-  <p class="booking-alt">
+  {link && <p class="booking-alt">
     Prefer to talk first? Call <a href={`tel:${site.phoneIntl}`}>{site.phone}</a> or <a href={`mailto:${site.email}?subject=Web%20Enquiry`}>email me</a>.
-  </p>
+  </p>}
 </div>
 
 <script is:inline>

@@ -42,7 +42,8 @@ export const site = {
   // fees: [{ label: 'Initial consultation (90 minutes)', price: '£000' }]
   fees: null as null | { label: string; price: string }[],
   // Cal.com booking link for the free call (event slug must match in Cal.com).
-  calLink: 'balbina-garza/15min',
+  // Empty shows a 'coming soon' box with call and email buttons instead of the calendar.
+  calLink: '',
   // Fees are not published. This line replaces a price list.
   feesNote: 'I am happy to talk about fees over the phone, and I have space for a couple of reduced fee places.',
 };

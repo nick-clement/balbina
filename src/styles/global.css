@@ -373,3 +373,10 @@ body[data-tone='blush'] { --tone: var(--blush); }
 .footer-marks > img { width: 6.6rem; }
 .mark-tile { background: var(--paper); padding: 0.6rem 0.8rem; border-radius: 6px; line-height: 0; }
 .mark-tile img { width: 9.4rem; }
+
+/* Booking pending (no Cal.com link yet) */
+.cal-pending { margin-top: 1.5rem; background: #fffcf4; border: 1px solid var(--rule); border-radius: 1rem; padding: clamp(1.25rem, 3vw, 2rem); }
+.cal-pending-head { font-family: var(--display); font-weight: 600; font-size: 1.2rem; margin: 0 0 0.4rem; }
+.cal-pending-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.25rem 0 0; }
+.btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.btn-ghost:hover { background: var(--ink); color: var(--paper); }
