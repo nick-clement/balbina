@@ -25,7 +25,6 @@ export const site = {
   // Opens Google Maps on the address. Swap for her Google Business Profile link when she shares it.
   mapUrl: 'https://share.google/Vw2WajUceWWJuHS5T',
 
-  ico: '00012182897',
   years: 27,
   languages: ['English', 'Spanish'],
 
@@ -42,7 +41,7 @@ export const site = {
   // Add fees here when she has agreed them, e.g.
   // fees: [{ label: 'Initial consultation (90 minutes)', price: '£000' }]
   fees: null as null | { label: string; price: string }[],
-  // Cal.com booking link for the free call, e.g. 'balbina-garza/15min'. Leave empty to show the preview calendar.
+  // Cal.com booking link for the free call (event slug must match in Cal.com).
   calLink: 'balbina-garza/15min',
   // Fees are not published. This line replaces a price list.
   feesNote: 'I am happy to talk about fees over the phone, and I have space for a couple of reduced fee places.',

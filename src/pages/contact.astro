@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
-import BookingPreview from '../components/BookingPreview.astro';
 import CalEmbed from '../components/CalEmbed.astro';
 import { site } from '../data/site';
 import { breadcrumbSchema } from '../lib/schema';
@@ -42,12 +41,12 @@ import { breadcrumbSchema } from '../lib/schema';
             </dl>
           </li>
         </ul>
-        <p class="muted" style="margin-top:1.5rem">
+        <p class="muted contact-note">
           This is not an emergency service. If a child or young person is in immediate danger, call 999.
         </p>
       </div>
 
-      {site.calLink ? <CalEmbed /> : <BookingPreview />}
+      <CalEmbed />
     </div>
   </section>
 

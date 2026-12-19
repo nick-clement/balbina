@@ -1,7 +1,7 @@
 # Balbina Garza Delgado: website
 
-Astro static site. Content lives in plain files, so there is no database and no CMS to maintain.
-A CMS (Keystatic) can be added later if Balbina wants to edit herself.
+Astro static site for www.balbinagarzapsychotherapy.com. Content lives in plain files, so there is
+no database and no CMS to maintain.
 
 ## Run it
 
@@ -13,48 +13,35 @@ A CMS (Keystatic) can be added later if Balbina wants to edit herself.
 
 | To change | Edit |
 | --- | --- |
-| Phone, email, address, fees, free-call wording | `src/data/site.ts` |
+| Phone, email, address, hours, fees note, Cal.com link | `src/data/site.ts` |
 | FAQ questions and answers (also feeds the FAQ structured data) | `src/data/faqs.ts` |
 | A service page | `src/content/services/*.md` |
+| A "what I help with" page | `src/content/concerns/*.md` |
 | Add a journal article | new file in `src/content/journal/`, set `draft: false` |
-| Home, About, First session, Contact copy | `src/pages/*.astro` |
+| Home, About, First session, Contact, Spanish, Privacy copy | `src/pages/*.astro` |
 | Colours, fonts, spacing | tokens at the top of `src/styles/global.css` |
+| Response headers and caching | `public/_headers` |
 
-The journal link, page and sitemap entry stay hidden until the first article has `draft: false`.
+The journal link, page and sitemap entry stay hidden until an article has `draft: false`.
 
-## Deploy (Vercel)
+## Hosting
 
-1. Import the project. Framework preset: Astro.
-2. Add environment variables for the contact form (`api/contact.js` emails enquiries through Resend):
-   - `RESEND_API_KEY`
-   - `CONTACT_TO` (where enquiries go)
-   - `CONTACT_FROM` (a verified sender, e.g. `Website <hello@balbinagarzapsychotherapy.com>`)
-3. Point the domain from Wix to Vercel. The four old URLs (`/`, `/about`, `/services`, `/contact`) are kept, so no redirects are needed.
+Netlify (free plan), deploying the `main` branch. Build command `npm run build`, publish directory `dist`.
+Every push to `main` goes live in a minute or two.
 
-## Remove before launch
+- URLs have no trailing slash (`/about`). The build outputs `about.html` style files so Netlify
+  serves them without redirecting to `/about/`. Keep `build.format: 'file'` in `astro.config.mjs`.
+- The canonical domain is `www`. DNS is at Wix: `www` is a CNAME to `balbinagarza.netlify.app`,
+  and the bare domain has an A record to Netlify's load balancer.
+- The domain is registered at Wix. Do not close the Wix account.
 
-`vercel.json` sends `X-Robots-Tag: noindex, nofollow` on every page so the public preview
-address cannot be indexed by Google. **Delete that header line when the site goes live on
-balbinagarzapsychotherapy.com**, or the real site will never rank.
+## Booking
 
-## Before launch: confirm with Balbina
-
-Search for `REVIEW` in `src/pages/privacy.astro`, and check each item below.
-
-- Whether the address (33 Gay Street, BA1 2NT) shows on the site. It is already public on Google Maps.
-  `showAddress` in `src/data/site.ts` controls the page text and the structured data together.
-- Fees. Add them to `fees` in `src/data/site.ts` and they appear on the First session page.
-- Experience: confirmed as 25 years (updated on the site).
-- The professional body's name. Her Services page says "Association of Child and Adolescent Psychotherapists"; her About page says "Association of Child Psychotherapists". The site uses the second.
-- Her Services page cites the Data Protection Act 1998, which has been replaced. The new privacy page avoids it. Add her ICO registration number and how long she keeps enquiry emails.
-- Whether to add "limits of confidentiality" wording (safeguarding). The current copy says "strictly confidential", as her old site does.
-- Spanish-language sessions? If yes, it is a real differentiator.
-- Every line of rewritten copy in `src/content/services/` and the home page statement needs her approval.
-- Photography: a portrait, her room and the building entrance. Add an `og:image` once there is one.
-- Ask whether she can log in to her Google Business Profile, and agree one business name to use everywhere.
+The free 15-minute call is a Cal.com inline embed on `/contact#book`. The event slug in Cal.com must
+match `calLink` in `src/data/site.ts`.
 
 ## Later
 
 - Area pages (Keynsham, Bradford on Avon and so on), only where she genuinely sees families.
-- Journal: the outline for "Child psychotherapist, counsellor or CAMHS?" is in `src/content/journal/` as a draft.
-- Keystatic, if she wants to edit pages herself.
+- Journal: "Child psychotherapist, counsellor or CAMHS?" is a draft in `src/content/journal/`.
+- A CMS (Keystatic), if she wants to edit pages herself.

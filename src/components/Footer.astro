@@ -1,9 +1,10 @@
 ---
+const { lang } = Astro.props as { lang?: string };
 import { site } from '../data/site';
 const year = new Date().getFullYear();
 ---
 
-<footer class="site-footer">
+<footer class="site-footer" lang={lang}>
   <div class="container footer-grid">
     <div>
       <p class="footer-name">{site.name}</p>

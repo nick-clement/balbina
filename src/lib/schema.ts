@@ -32,7 +32,8 @@ export function businessSchema() {
       { '@type': 'Country', name: 'United Kingdom' },
     ],
     founder: { '@id': personId },
-    sameAs: [site.linkedin],
+    image: `${base}/og.png`,
+    sameAs: [site.linkedin, site.mapUrl],
     openingHoursSpecification: site.hours.map((h) => ({
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: h.day,

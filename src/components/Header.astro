@@ -1,4 +1,5 @@
 ---
+const { lang } = Astro.props as { lang?: string };
 import { getCollection } from 'astro:content';
 import { site } from '../data/site';
 
@@ -11,11 +12,11 @@ const links = [
   ...(posts.length ? [{ href: '/journal', label: 'Journal' }] : []),
   { href: '/contact', label: 'Contact' },
 ];
-const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+const current = Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/$/, '') || '/';
 const isCurrent = (href: string) => current === href || current.startsWith(`${href}/`);
 ---
 
-<header class="site-header">
+<header class="site-header" lang={lang}>
   <div class="container header-inner">
     <a class="brand" href="/" aria-label={`${site.name}, home`}>
       <span class="brand-name">{site.name}</span>

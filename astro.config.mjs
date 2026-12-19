@@ -11,7 +11,7 @@ const journalLive = readdirSync(journalDir).some(
 export default defineConfig({
   site: 'https://www.balbinagarzapsychotherapy.com',
   trailingSlash: 'never',
-  build: { format: 'directory' },
+  build: { format: 'file' },
   integrations: [
     sitemap({
       filter: (page) => journalLive || !/\/journal$/.test(page),

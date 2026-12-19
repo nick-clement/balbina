@@ -1,7 +1,7 @@
 ---
 title: "Friendships and relationships"
 h1: "Help with friendship and relationship difficulties"
-seoTitle: "Friendship and Relationship Difficulties in Teens | Bath Therapist"
+seoTitle: "Friendship and Relationship Difficulties in Teens | Bath"
 description: "Psychotherapy in Bath and online for young people finding friendships, belonging and close relationships hard."
 summary: "Feeling left out, falling out, or finding closeness hard can hurt deeply. Therapy offers a place to understand why."
 order: 8
